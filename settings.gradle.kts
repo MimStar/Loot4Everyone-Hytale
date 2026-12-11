@@ -10,7 +10,7 @@ plugins {
 
 hytale {
     usePatchline("release")
-    useVersion("0.7.0")
+    useVersion("0.8.0")
 
     repositories {
         // Any external repositories besides: MavenLocal, MavenCentral, HytaleMaven, and CurseMaven
